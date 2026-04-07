@@ -1,0 +1,15 @@
+server:
+  port: 12001
+spring:
+  application:
+    name: provider-12001
+
+eureka:
+  instance:
+    prefer-ip-address: true #使用IP
+    instance-id: "${spring.cloud.client.ip-address}:${server.port}" #实例唯一标识
+    lease-renewal-interval-in-seconds: 5
+    lease-expiration-duration-in-seconds: 90
+  client:
+    service-url:
+      defaultZone: "http://localhost:9000/eureka/" #Eureka Server地址

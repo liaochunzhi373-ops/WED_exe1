@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Service_Consumer_12002" />
+        <module name="Entity" />
+        <module name="Service_Consumer_10002" />
+        <module name="Eureka_Service_9001" />
+        <module name="Eureka_Service_9002" />
+        <module name="Service_Provider_12001" />
+        <module name="Eureka_Service_9000" />
+        <module name="Service_Provider_10001" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>
