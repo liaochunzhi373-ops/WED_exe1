@@ -2,7 +2,7 @@ server:
   port: 12001
 spring:
   application:
-    name: provider-12001
+    name: provider2-service
 
 eureka:
   instance:
@@ -12,4 +12,4 @@ eureka:
     lease-expiration-duration-in-seconds: 90
   client:
     service-url:
-      defaultZone: "http://localhost:9000/eureka/" #Eureka Server地址
+      defaultZone: "http://eurekaServer9000:9000/eureka/,http://eurekaServer9001:9001/eureka/,http://eurekaServer9002:9002/eureka/" #Eureka Server地址

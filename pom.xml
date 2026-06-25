@@ -17,6 +17,8 @@
         <module>Eureka_Service_9000</module>
         <module>Eureka_Service_9001</module>
         <module>Eureka_Service_9002</module>
+        <module>Service_Provider_10011</module>
+        <module>Service_Provider_10021</module>
     </modules>
 
     <properties>

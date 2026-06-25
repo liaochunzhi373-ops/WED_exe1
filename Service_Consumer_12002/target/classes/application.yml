@@ -13,3 +13,28 @@ eureka:
   client:
     service-url:
       defaultZone: "http://eurekaServer9000:9000/eureka/,http://eurekaServer9001:9001/eureka/,http://eurekaServer9002:9002/eureka/" #Eureka Server地址
+
+feign:
+  client:
+    config:
+      default:
+        connectTimeout: 5000
+        readTimeout: 10000
+
+#断路器配置
+resilience4j:
+  circuitbreaker:
+    configs:
+      default:
+        sliding-window-type: TIME_BASED
+        sliding-window-size: 10
+        minimum-number-of-calls: 5
+        automatic-transition-from-open-to-half-open-enabled: true
+        wait-duration-in-open-state: 5s #从打开到半开的等待时间
+        permitted-number-of-calls-in-half-open-state: 3 #半开状态允许通过的请求个数
+    instances:
+      breakB:
+        base-config: default
+        failure-rate-threshold: 50 #失败率阈值，单位百分比，超过这个值断路器打开
+        slow-call-rate-threshold: 30
+        slow-call-duration-threshold: 2s
